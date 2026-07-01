@@ -1,0 +1,8 @@
+{
+  "defaultAgent": "main",
+  "defaultSessionKey": "agent:main:openclaw-weixin:96449fd01f2a-im-bot:direct:o9cq80zqk_zu7nxxvmxzlga2oahg@im.wechat",
+  "defaultModel": "zai-org/glm-5.2",
+  "defaultDeliver": true,
+  "defaultLocal": false,
+  "python": "python"
+}
